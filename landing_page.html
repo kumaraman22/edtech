@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Udaan - Learning Platform</title>
+<!-- BEGIN: Tailwind Configuration -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandYellow: '#fdbf3b',
+            brandOrange: '#ff8c3a',
+            bgGray: '#fcfcfc',
+            cardBorder: '#fef3c7',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: Tailwind Configuration -->
+<style data-purpose="custom-styling">
+    .card-shadow {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+    .custom-gradient-btn {
+      background: linear-gradient(to right, #fdbf3b, #ffb01f);
+    }
+    .dropdown-shadow {
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body class="bg-bgGray font-sans text-slate-800">
+<!-- BEGIN: MainHeader -->
+<header class="bg-white border-b border-gray-100 py-4 px-6 md:px-12 flex items-center justify-between sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<!-- Logo Section -->
+<div class="flex items-center gap-2 cursor-pointer" data-purpose="logo">
+<div class="w-8 h-8 bg-brandYellow rounded-sm flex items-center justify-center transform rotate-12">
+<div class="w-4 h-4 bg-white rounded-full"></div>
+</div>
+<span class="text-2xl font-bold tracking-tight text-slate-800">Udaan</span>
+</div>
+<!-- Navigation Menu -->
+<nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600">
+<a class="hover:text-brandOrange transition-colors" href="#">Home</a>
+<div class="relative group">
+<button class="flex items-center gap-1 hover:text-brandOrange transition-colors">
+            Courses
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<!-- BEGIN: Courses Dropdown -->
+<div class="absolute left-0 mt-2 w-48 bg-white border border-gray-100 rounded-xl dropdown-shadow p-2 opacity-0 group-hover:opacity-100 transition-all invisible group-hover:visible translate-y-2 group-hover:translate-y-0" data-purpose="dropdown-menu">
+<a class="flex items-center gap-3 p-3 hover:bg-orange-50 rounded-lg transition-colors" href="#">
+<span class="bg-orange-100 text-orange-500 p-1 rounded">🧮</span>
+<span class="text-sm">Math</span>
+</a>
+<a class="flex items-center gap-3 p-3 hover:bg-orange-50 rounded-lg transition-colors" href="#">
+<span class="bg-blue-100 text-blue-500 p-1 rounded">💻</span>
+<span class="text-sm">Coding</span>
+</a>
+<a class="flex items-center gap-3 p-3 hover:bg-orange-50 rounded-lg transition-colors" href="#">
+<span class="bg-teal-100 text-teal-500 p-1 rounded">💬</span>
+<span class="text-sm">English</span>
+</a>
+<a class="flex items-center gap-3 p-3 hover:bg-orange-50 rounded-lg transition-colors" href="#">
+<span class="bg-green-100 text-green-500 p-1 rounded">🔬</span>
+<span class="text-sm">Science</span>
+</a>
+</div>
+<!-- END: Courses Dropdown -->
+</div>
+<a class="hover:text-brandOrange transition-colors" href="#">About Us</a>
+<a class="hover:text-brandOrange transition-colors" href="#">Blogs</a>
+</nav>
+</div>
+<!-- Header Actions -->
+<div class="flex items-center gap-4">
+<button class="bg-brandYellow hover:bg-[#ffb01f] px-6 py-3 rounded-full font-semibold text-slate-800 transition-all transform hover:scale-105" data-purpose="trial-button">
+        Book a FREE trial
+      </button>
+<button class="border border-slate-300 px-8 py-3 rounded-full font-semibold text-slate-700 hover:bg-slate-50 transition-all" data-purpose="login-button">
+        Login
+      </button>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: MainContent -->
+<main class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 p-8 lg:p-16">
+<!-- Left Column: Visual Dashboard -->
+<div class="relative grid grid-cols-12 grid-rows-6 gap-4 min-h-[700px]" data-purpose="features-grid">
+<!-- Goal Tracking Card -->
+<div class="col-span-3 row-span-4 bg-white rounded-3xl p-5 border border-orange-100 card-shadow">
+<h3 class="text-xl font-bold mb-4">Goal Tracking</h3>
+<ul class="text-[10px] space-y-3 text-slate-500">
+<li class="flex gap-2">
+<span class="text-brandOrange">•</span>
+<span>Add learning goals</span>
+</li>
+<li class="flex gap-2">
+<span class="text-brandOrange">•</span>
+<span>Practice daily with activities and quizzes</span>
+</li>
+<li class="flex gap-2">
+<span class="text-brandOrange">•</span>
+<span>Complete evaluations and milestones to unlock rewards</span>
+</li>
+</ul>
+<!-- Progress Viz -->
+<div class="mt-8 flex justify-center items-end gap-1 h-12">
+<div class="w-4 bg-red-100 h-1/2 rounded-t-sm"></div>
+<div class="w-4 bg-yellow-100 h-2/3 rounded-t-sm"></div>
+<div class="w-4 bg-green-100 h-1/3 rounded-t-sm"></div>
+</div>
+</div>
+<!-- AI Powered Card -->
+<div class="col-span-3 row-span-2 bg-white rounded-3xl p-5 border border-orange-100 card-shadow flex flex-col items-center justify-center text-center">
+<h3 class="text-lg font-bold">AI-powered</h3>
+<p class="text-[10px] text-teal-600 mb-4 leading-tight">adaptive learning journey</p>
+<div class="w-20 h-20 bg-orange-50 rounded-full flex items-center justify-center relative">
+<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm">
+<span class="text-2xl">🤖</span>
+</div>
+<!-- Decorative orange curve -->
+<div class="absolute -inset-2 border-2 border-orange-300 rounded-full border-t-transparent border-r-transparent rotate-45"></div>
+</div>
+</div>
+<!-- Center Hero Image Wrapper -->
+<div class="col-span-5 row-span-4 flex items-center justify-center z-10 -ml-4 -mr-4">
+<!-- Using placeholder for the girl student image -->
+<div class="w-full h-full relative">
+<img alt="Happy Student" class="w-full h-full object-contain rounded-3xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCzCcjBmt7ywivypapzhSNYidlthu9K4KiG6mpSCZFJvlZEe5-ICRM5UDfzQXmmXYXTfMqtWJ49kNckkZ7tZz7_1rgicxM-YKU5a66WWFurONCc2aEXsL9iO2Iba471BsIlON7NkuZx0nsfx7jUMQve2BJYfB-iCxwBNCT-wf3CI8nKcPIMAS1oeeDKPF-kHEccS7vfuV9xJ02GizKrFFE4_yNb1Waz9t8xx29UebgtqPnOiTestaHUhwSZ_iSIlkw_lNc0jcKzQ2w"/>
+<!-- Floating Icons from the UI -->
+<div class="absolute top-10 left-5 bg-white p-2 rounded-full shadow-lg text-yellow-500">🏆</div>
+<div class="absolute top-20 right-5 bg-white p-2 rounded-full shadow-lg text-orange-500">🔥</div>
+<div class="absolute bottom-20 left-0 bg-white p-2 rounded-full shadow-lg text-orange-400">🏅</div>
+<div class="absolute bottom-10 right-10 bg-white p-2 rounded-full shadow-lg text-yellow-400">✨</div>
+</div>
+</div>
+<!-- Parents Rating Card -->
+<div class="col-span-2 row-span-1 bg-white rounded-3xl p-3 border border-orange-100 card-shadow flex flex-col items-center justify-center">
+<p class="text-[10px] text-slate-500">Parents rated us</p>
+<p class="text-lg font-bold">4.5</p>
+<div class="flex text-yellow-400 text-xs">★★★★★</div>
+</div>
+<!-- Countries Card -->
+<div class="col-span-2 row-span-1 bg-white rounded-3xl p-3 border border-orange-100 card-shadow flex flex-col items-center justify-center">
+<div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-500 text-lg">🌍</div>
+<p class="text-lg font-bold">15+</p>
+<p class="text-[10px] text-slate-500">Countries</p>
+</div>
+<!-- Badges Card -->
+<div class="col-span-3 row-span-1 bg-white rounded-3xl p-3 border border-orange-100 card-shadow">
+<p class="text-[10px] font-bold mb-1">Earn badges</p>
+<p class="text-[8px] text-slate-500 mb-2">for your achievements</p>
+<div class="flex -space-x-1">
+<div class="w-6 h-6 rounded-full bg-slate-200 border border-white flex items-center justify-center text-[10px]">🛡️</div>
+<div class="w-6 h-6 rounded-full bg-slate-200 border border-white flex items-center justify-center text-[10px]">🎖️</div>
+<div class="w-6 h-6 rounded-full bg-slate-200 border border-white flex items-center justify-center text-[10px]">🥇</div>
+<div class="w-6 h-6 rounded-full bg-slate-200 border border-white flex items-center justify-center text-[10px]">🏅</div>
+</div>
+</div>
+<!-- Worksheets Card -->
+<div class="col-span-3 row-span-1 bg-white rounded-3xl p-3 border border-orange-100 card-shadow flex flex-col items-center justify-center text-center">
+<p class="text-lg font-bold">15000+</p>
+<p class="text-[10px] text-teal-600">exercises and worksheets</p>
+</div>
+<!-- Mentors Card -->
+<div class="col-span-4 row-span-2 bg-white rounded-3xl p-4 border border-orange-100 card-shadow flex flex-col items-center">
+<div class="flex -space-x-2 mb-2">
+<img alt="Mentor" class="w-8 h-8 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbkVQy6IpRjemYv-G_h-AJEKL_b3Ip3dcdIKFv_GfCCPnP84LnJhqUvXje4_xWtzlZFKo783Mc_NtoWopJz-KSeH0EUA-VOcieg7LjDyhWyex5pu6_IzoklQ8ygIpNH-x-B3NoqsUuVvfzpIZceyNAGtSLQNamescbHcbtBiWTG3Xi5L3KY-ZJsE4rAz-G1BM_58PDNTyIPO5TY0AuQnUpZaKeUiCTOj0IxosvA1qQIfwAgDBGMEU6iIC8x6CsnVvpLIlVG7SYrXeG"/>
+<img alt="Mentor" class="w-8 h-8 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkQ-KPHm3ovJanCPuWIA7K-O_5_HMPMdwHYH887yjl8E5pHDyrkz1hMalIsrGFalQJTT2ENElsyVFtxh4OHfCR1roJlP31pQIoo6ieTNRywSS9eH5XGTNq5GRt738lJWd_SQa9AK9SV09XaKc_Q4HeXHh5zxkt615erDcbS1JYO06GqZPCbOXgHxciGlRJZFcJ8A6BtucmXiVJzhqhhVuJbAWsZ-kiRtxuYyQzflnVEAVEb21Sms90I_ZhpiQDruIHB_2xI_1voFWT"/>
+<img alt="Mentor" class="w-8 h-8 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANNGp-nkhi6jx4RXh1onXB_lQuF7NruIAxthx5kmw4G-RmC0AEhsUduh55g2TCynzGyNNSekogHsRnaDWG2wFIGfM1YT01APVRbi9Mrh6TGOToy2uhOSKfow65oxJvz8F-mlFnYLbQLOaFSspZRLZSODo18Lub7ECX4AKJU7MWHvyAFWcfsYtm7OYyhYaAGfOkLDT9ykLzyLu9CuIJF6WhRXcgXhmf7sa9nqRTSKvaZVdoNQdPq5j2JDkTdPcpiun_15AdN4Yn7dp_"/>
+<img alt="Mentor" class="w-8 h-8 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAifoRFC8re57u91MsQ4TzPBYbua35lVU-GovOFaz2wJD-LqdPkq-K7JJoXz1A-VQdJQ4TETqwouaQM2-mdO9DumEIwM9NAieWfKbPG-injj-iPngRgkApzhssuByhTdVaLFonUAjltGQAUFCDowvD8NvWy2ZcYMJ8OlB4z3uqjBnGGozUri1Vj40mdaXDKxf3wkfdxOBasSjWotcnl9SsCHXsKVyncuMjYckEddh800V45Y1yUrQi8wcTiHCKwAQ5aK3Zcg9ztKUg9"/>
+</div>
+<p class="text-[10px] text-teal-600">Registered mentors</p>
+<p class="text-xl font-bold">800+</p>
+</div>
+<!-- Languages Card -->
+<div class="col-span-3 row-span-2 bg-white rounded-3xl p-4 border border-orange-100 card-shadow flex flex-col items-center justify-center text-center">
+<p class="text-[10px] text-slate-500">Learn</p>
+<p class="text-lg font-bold">5+ Languages</p>
+<div class="flex gap-1 mt-2">
+<span class="w-6 h-4 bg-blue-800 rounded-sm"></span>
+<span class="w-6 h-4 bg-red-600 rounded-sm"></span>
+<span class="w-6 h-4 bg-yellow-500 rounded-sm"></span>
+<span class="w-6 h-4 bg-green-700 rounded-sm"></span>
+</div>
+</div>
+<!-- Students Count Card -->
+<div class="col-span-5 row-span-2 bg-white rounded-3xl p-4 border border-orange-100 card-shadow flex flex-col items-center justify-center">
+<p class="text-[10px] text-slate-500">Loved by over</p>
+<p class="text-2xl font-bold mb-2">30000+ students</p>
+<div class="flex -space-x-2">
+<img alt="Student" class="w-6 h-6 rounded-full border border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9LofxgFVCR0qK4qd8KxDCNlDgXxwxkFSVlhVxvgIcUydBuGXKBi7LuAGdtLoP9mXlqEW77TGP6CjFr4RkzqhpDgY1VjxhvdmsKBjlcVzzNsGNizeQSF1oEnZIbfNyH9aG-jYWZ7wOc0Cf3FKDHwlyvOzuu5HKkwbvnwPgFG-8-2Fotv-J6grxeZ-tz3IAb358gonp1YZSN8tITl35_ZTDlMMRjllx-RxWn1Tx68w5WspF3cmxOaVfGNc2nj7vQQD8x2mONnkakXWK"/>
+<img alt="Student" class="w-6 h-6 rounded-full border border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTzNVghRLWUvBuoRkUoxqyzf5Yvzv4jjRDL1i6CL_IoDxK2KHaMnu6fTyFDgMp1HuvD55MW8UQiAsxevFF5LHwlQ60mS5-n3RbjRN4M0q_eFtPC-h_rrn3SDi-bU9Ge7Wkn5aUtlnyJ9gqxxZHFuf0MHmpDe-O6Nh4acm1IkzeQIffMT10SgcA6SwTUDPbRM55chNHwiDJsaGRTCimJz-Qi04sEJ7UxrHi0KxXAHlWLkiDuF9jTuubxBIB1UvfgNfz3uWIAw52hjcV"/>
+<img alt="Student" class="w-6 h-6 rounded-full border border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYmKFZR8rF1uehfVixvKGyg-niLExnpXEjw1QxRblNLPidOf8ZhkV0pZCNj9JK8xw1wk-3JX_Z3V53EgF1b3diroFgbJBWGZML7ZXmQNMDgdZi87Cz427Njia32Dfn3rG8mfm4xgkKFtrifOQlUgF1Iyj2G0O-b9v209uw4VaY2bGtuHFWok8YtxfcZ_WWYwRjIzXTTPeksg6SP3EMolz60_s0r2aoX9nqZSkSH9OwGQzpMfUhvV6satTRtDecRQKn--ftIWgixSLq"/>
+<img alt="Student" class="w-6 h-6 rounded-full border border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9vZBSMkW9BplfsNl1SOEKXGMtIu4WcdPKdPZ6LORWRvN3Sd4v5PfDTcdINJIP2e5iGGI2F3-YekXDBGAlZR5r6ajYXOxL2ZsW2oD3026JdDO7Z6ceoEwN741wYl5yUBMacxNDqOwjAHvPAN8Hrt-su25RZPi1-MMbd1arQ54ueg1o54_PmF8YnVzlfjataHkJVt8DXW-Vwck6H0b78KrArKcylbWguJtqwajzg8AAvOo_iXpOQ0ea_1hs6WBnjeLbhmMKHfhdsLiN"/>
+</div>
+</div>
+</div>
+<!-- Right Column: Welcome and Portals -->
+<div class="flex flex-col justify-center items-center lg:items-start space-y-10 px-4">
+<div class="text-center lg:text-left">
+<h1 class="text-4xl md:text-5xl font-medium text-slate-600">Welcome to <span class="text-brandOrange font-bold">Udaan</span></h1>
+</div>
+<!-- Portal Cards Container -->
+<div class="w-full max-w-lg space-y-6">
+<!-- Student Zone Card -->
+<div class="bg-white border border-gray-100 rounded-[40px] p-8 card-shadow flex items-start gap-6 group hover:border-brandYellow transition-all duration-300" data-purpose="portal-card">
+<div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+<div class="w-8 h-8 bg-brandOrange rounded-full opacity-80 flex items-center justify-center">
+<div class="w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+<div class="flex-1">
+<h2 class="text-2xl font-bold text-slate-800 mb-2">Student zone</h2>
+<p class="text-slate-500 leading-relaxed mb-6">Only for registered students to track, manage and attend online classes.</p>
+<button class="w-full custom-gradient-btn text-slate-800 font-bold py-4 px-6 rounded-2xl flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+              Login to Student zone 
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+<!-- Sandbox Card -->
+<div class="bg-white border border-gray-100 rounded-[40px] p-8 card-shadow flex items-start gap-6 group hover:border-brandYellow transition-all duration-300" data-purpose="portal-card">
+<div class="w-16 h-16 bg-yellow-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+<div class="w-8 h-8 border-4 border-brandYellow rounded-full rotate-45 flex items-center justify-center">
+<div class="w-2 h-2 bg-brandYellow rounded-full"></div>
+</div>
+</div>
+<div class="flex-1">
+<h2 class="text-2xl font-bold text-slate-800 mb-2">Sandbox</h2>
+<p class="text-slate-500 leading-relaxed mb-6">Available for everyone! Add learning goals, complete activities, do AI quizzes and much much more!</p>
+<button class="w-full custom-gradient-btn text-slate-800 font-bold py-4 px-6 rounded-2xl flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+              Login to Sandbox 
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- END: MainContent -->
+<footer class="mt-auto border-t border-gray-100 py-8 text-center text-slate-400 text-sm">
+    © 2024 Udaan Learning Platform. All rights reserved.
+  </footer>
+</body></html>

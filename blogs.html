@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "tertiary": "#005ac2",
+                  "surface-variant": "#d3e4fe",
+                  "error": "#ba1a1a",
+                  "surface-container-highest": "#d3e4fe",
+                  "outline": "#847561",
+                  "on-secondary": "#ffffff",
+                  "surface": "#f8f9ff",
+                  "primary-container": "#ffb129",
+                  "surface-tint": "#815500",
+                  "on-tertiary-fixed": "#001a42",
+                  "outline-variant": "#d7c4ad",
+                  "surface-dim": "#cbdbf5",
+                  "secondary-fixed": "#e2e2e2",
+                  "on-background": "#0b1c30",
+                  "on-tertiary-fixed-variant": "#004395",
+                  "on-tertiary": "#ffffff",
+                  "on-secondary-fixed": "#1a1c1c",
+                  "tertiary-container": "#a4c0ff",
+                  "primary-fixed": "#ffddb2",
+                  "primary": "#815500",
+                  "error-container": "#ffdad6",
+                  "on-surface": "#0b1c30",
+                  "surface-container-high": "#dce9ff",
+                  "on-primary-fixed": "#291800",
+                  "inverse-primary": "#ffb94c",
+                  "on-error-container": "#93000a",
+                  "on-surface-variant": "#524534",
+                  "background": "#f8f9ff",
+                  "inverse-surface": "#213145",
+                  "primary-fixed-dim": "#ffb94c",
+                  "surface-container-low": "#eff4ff",
+                  "secondary-container": "#dfe0e0",
+                  "on-error": "#ffffff",
+                  "surface-bright": "#f8f9ff",
+                  "surface-container-lowest": "#ffffff",
+                  "on-primary-fixed-variant": "#624000",
+                  "secondary": "#5d5f5f",
+                  "on-primary": "#ffffff",
+                  "on-secondary-fixed-variant": "#454747",
+                  "inverse-on-surface": "#eaf1ff",
+                  "tertiary-fixed": "#d8e2ff",
+                  "surface-container": "#e5eeff",
+                  "on-secondary-container": "#616363",
+                  "on-tertiary-container": "#004ba3",
+                  "tertiary-fixed-dim": "#adc6ff",
+                  "secondary-fixed-dim": "#c6c6c7",
+                  "on-primary-container": "#6c4700"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "lg": "48px",
+                  "base": "8px",
+                  "sm": "12px",
+                  "gutter": "24px",
+                  "xl": "80px",
+                  "xs": "4px",
+                  "md": "24px",
+                  "container-max": "1280px"
+          },
+          "fontFamily": {
+                  "label-caps": ["Lexend"],
+                  "h3": ["Plus Jakarta Sans"],
+                  "body-lg": ["Lexend"],
+                  "body-md": ["Lexend"],
+                  "h2": ["Plus Jakarta Sans"],
+                  "h1": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+                  "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                  "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                  "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "h2": ["36px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                  "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #f8f9ff;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopNavBar Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800">
+<div class="flex justify-between items-center h-16 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold tracking-tighter text-orange-500 dark:text-orange-400 font-plus-jakarta-sans">Udaan</div>
+<nav class="hidden md:flex space-x-8 font-plus-jakarta-sans text-sm font-medium tracking-tight">
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 dark:hover:text-orange-300 transition-colors" href="#">Courses</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 dark:hover:text-orange-300 transition-colors" href="#">Learning Path</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 dark:hover:text-orange-300 transition-colors" href="#">AI Tutor</a>
+<a class="text-orange-500 dark:text-orange-400 border-b-2 border-orange-500 pb-1" href="#">Blog</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 dark:hover:text-orange-300 transition-colors" href="#">Community</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-gray-600 hover:text-orange-500 transition-colors" data-icon="notifications">notifications</button>
+<button class="px-6 py-2 bg-primary-container text-on-primary-container rounded-full font-label-caps text-label-caps active:scale-95 transition-transform duration-150">Get Started</button>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-16">
+<!-- Hero Section -->
+<section class="py-xl px-gutter max-w-7xl mx-auto text-center">
+<h1 class="font-h1 text-h1 text-on-background mb-base">Our Blog</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Insights and updates from the world of 1:1 learning. Discover tips, tricks, and educational breakthroughs.</p>
+</section>
+<!-- Main Content: Blog Grid -->
+<section class="py-lg px-gutter max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Blog Card 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="h-48 overflow-hidden">
+<img alt="Child learning" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A bright, high-key photograph of a smiling young student wearing colorful headphones while interacting with a tablet. The setting is a minimalist, modern educational space with soft ambient lighting and pops of primary orange in the background. The aesthetic is clean, professional, and encouraging, emphasizing a positive 1:1 learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpx0FcOzF8cUFcMbk-qp5MF6Fanb5BDmmgFaSXAyMfFH1ojs2Fj5d2T8v0d8P1cxFNpL0f5Uvk51f2uOX3pLkkcxTMnDyPpifnIIIRLvr3SrCbCxmkDYyNR6u1mLmDHQHtTzVp18_GkvFcyBp7zHD7R-tkao0WKdGEDMN9BAr-a-TcO2Hz_RGcKZFakq4IqGqz5LgEvQkd_Q47PC-Y_N5pMQUGIdAhQzsuIan1SzDL2yLEG2kDHIRG2qifRVLnooynHIekrkuFewMb"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-primary font-label-caps text-label-caps rounded-full w-fit mb-sm">Learning</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-sm">The Power of Personalized Education</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">How tailored curriculums are changing the way children absorb complex concepts in science and math.</p>
+<a class="inline-flex items-center text-primary font-label-caps text-label-caps hover:underline" href="#">
+              Read More <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Blog Card 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="h-48 overflow-hidden">
+<img alt="AI Learning Path" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A high-tech digital representation of an AI-powered learning journey. Vibrant floating geometric shapes and dashed glowing paths connect icons of books and lightbulbs. The lighting is soft and diffused with a color palette of white, soft blues, and warm amber accents. The atmosphere is innovative and futuristic yet remains accessible and friendly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKuOgvrSz2rpu2U_E8gnuZjUDrGSzE2OcdYtUMWoWhp_ekNpnB-DlqVBcBYawUR6CnfAqrfzN4c-Lu-AJcRmER8GrIt2UkywlvuPK7jjmVeZhRNiQRWJVdb8LM7-pniJeUsGygwBKgmA9DyYRPnsIp1LleBd1tROdhwsRGDc6D6JHoWOWZeYaZctxSXu_YisfWK8GGDyvUQt5-uOPOD5rlmxOknDLV2tOIiwP8mKtwRqiCFBPhuRPlwKIzBQUZ1-unoj3pkLZMHLuq"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-primary font-label-caps text-label-caps rounded-full w-fit mb-sm">AI Innovation</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-sm">Meet Your AI Learning Sidekick</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Integrating artificial intelligence into daily study habits to boost memory retention and engagement.</p>
+<a class="inline-flex items-center text-primary font-label-caps text-label-caps hover:underline" href="#">
+              Read More <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Blog Card 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="h-48 overflow-hidden">
+<img alt="Parenting Tips" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A warm, candid scene of a parent and child sitting together at a clean wooden desk, looking at a bright digital screen with excitement. Soft sunlight streams through a nearby window, creating a gentle and cozy atmosphere. The design follows a modern light-mode look with a professional but inviting feel, using natural colors and orange highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7zqSkTFuBMelTPtT6pjgHm0G_kFsL7zMLz7s3mHdLPGk_7mbdoiCSK3e6QMO3A82Gu5vnmwNm5xPq7VwY36Uk3cgb8mKY0GpQekT5vxjyGf9KlcXR2bWlLqZdNf1A7WI44McKIIZGAj1lAdQU3m3p_QvBEt3mZCGZYohbHXyre9HWQi773ZjoRcZshLwbNQiG7rfx8_Qda5aVyqGn3QAN6-0daxPMcEMnqfoEBqyncgjc3EqosDc5Z1Depmx3uZvEx6x7c9RW0J62"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-primary font-label-caps text-label-caps rounded-full w-fit mb-sm">Parenting</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-sm">Building Curiosity at Home</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Simple strategies for parents to encourage a love for lifelong learning outside the classroom.</p>
+<a class="inline-flex items-center text-primary font-label-caps text-label-caps hover:underline" href="#">
+              Read More <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Blog Card 4 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="h-48 overflow-hidden">
+<img alt="Coding for kids" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A close-up shot of a modern laptop screen displaying colorful code blocks and a friendly robot avatar. The desk is organized with a few colorful pencils and a small plant. The lighting is bright and airy, representing a productive but stress-free digital workspace. The brand's signature orange is reflected in small desktop accessories." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmP0kuGI1Qxbp57Cbxe_6FxTc1KZmGMnJ5eZJdomr8ERkygi-mWiYQ21h5SuOXmCtJePr-b_Eu9c1Xe_5EGKhXxkJ1IqHipb-P2LvhWGc9Lk4POruvOhlPlC8U22p7GIuZaRv3wfjXIZGxSuESXW36uPuncYALuY69R5Q3BwHu8hp43rrMDyIj9w6KCBBRWuPkWnXxi4FmB4lT5HtmoYCJcGRWSU8-IfezCwVeEVW7ZB4APaU-lCnhzYrO1x8U70HlZUlHJ_Lb5dqK"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-primary font-label-caps text-label-caps rounded-full w-fit mb-sm">Technology</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-sm">Why Coding is the New Literacy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Understanding the fundamental logic behind programming and its benefits for young minds.</p>
+<a class="inline-flex items-center text-primary font-label-caps text-label-caps hover:underline" href="#">
+              Read More <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Blog Card 5 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="h-48 overflow-hidden">
+<img alt="Group study" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A group of diverse teenagers collaborating in a modern, glass-walled library. The environment is flooded with natural light. They are using laptops and tablets while discussing a project. The aesthetic is clean and academic, emphasizing teamwork and professional learning. Subtle warm amber lighting enhances the focus and energy of the scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuL3bl_hWBImPS04MG1w43cOFBmq1zAQfQG3fb781hG3qF2k3mYwRpy8CjdcsW1-MHWuJEcK19pH7T8-tS1MlzYwRjReMiYYT3FM2PKOcfOeNYJp5DhFnOVEN3RNcAeJnOzwEWhzixXk6z7l9p0jZRwV4x2nzfgC3AeJGnuoahpjF2sfy8VhrZbCG2zfsdDF9VdQLRNgMHXyS3B38jwWtLscwoBTBDYIyO8ZnnpbJPl4Rds3VfHKoUP6fWhKAK7mnXCEmfLt_6XZnd"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-primary font-label-caps text-label-caps rounded-full w-fit mb-sm">Community</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-sm">Learning Together: Peer Reviews</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Exploring the collaborative features of Udaan that connect students from across the globe.</p>
+<a class="inline-flex items-center text-primary font-label-caps text-label-caps hover:underline" href="#">
+              Read More <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Blog Card 6 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="h-48 overflow-hidden">
+<img alt="Mental wellness" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A peaceful and serene composition showing a student practicing deep breathing in a sunlit room. A simple notebook and a clear glass of water are on the side. The lighting is exceptionally soft and warm, creating a sense of calm and focus. The visual style is minimalist and clean, utilizing the neutral slate and white palette of the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_BmxjvaD6vKmSsrxtad421w_Q2Cu8FTO-pp89o5ZDP9PZsBTRAkHYLXo1FtGWN0ZAdx9CqQ9U3x5BicF7xJBDUkP9SjZy_4QYF2Ds0NHOMjGlqYuvH_17JGq4GnkK2gH8zwi7mT6JtU4-DYOFiBaO1te8tlXKVuCN20ICu6SrHQUJarz_YNH7Vl1st2dMh0T6BZQoO--pf6QE4DpBr7RFH8nnw2EqG1bXfXtxh5EmtHJuAYMLdLBsfN_OQubFZGtoPVvUWRJ5CMhw"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-primary font-label-caps text-label-caps rounded-full w-fit mb-sm">Wellness</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-sm">The Importance of Study Breaks</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Balancing intense learning sessions with restorative downtime for optimal cognitive performance.</p>
+<a class="inline-flex items-center text-primary font-label-caps text-label-caps hover:underline" href="#">
+              Read More <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- Pagination or Load More -->
+<div class="flex justify-center py-xl">
+<button class="px-8 py-3 border-2 border-primary text-primary font-label-caps text-label-caps rounded-full hover:bg-primary hover:text-white transition-all duration-300 active:scale-95">Load More Articles</button>
+</div>
+</main>
+<!-- Footer Navigation Shell -->
+<footer class="bg-gray-50 dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800 w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 py-12 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="flex flex-col space-y-4">
+<div class="text-xl font-bold text-orange-500 dark:text-orange-400 font-plus-jakarta-sans">Udaan</div>
+<p class="font-plus-jakarta-sans text-xs text-gray-500 dark:text-gray-400 max-w-sm">© 2024 Udaan Education. Empowering young minds through innovation. We believe in the potential of every child through personalized 1:1 mentorship.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col space-y-3">
+<a class="text-gray-500 dark:text-gray-400 font-plus-jakarta-sans text-xs hover:text-orange-500 dark:hover:text-orange-400 underline decoration-2 underline-offset-4 transition-opacity" href="#">About Us</a>
+<a class="text-gray-500 dark:text-gray-400 font-plus-jakarta-sans text-xs hover:text-orange-500 dark:hover:text-orange-400 underline decoration-2 underline-offset-4 transition-opacity" href="#">Careers</a>
+<a class="text-gray-500 dark:text-gray-400 font-plus-jakarta-sans text-xs hover:text-orange-500 dark:hover:text-orange-400 underline decoration-2 underline-offset-4 transition-opacity" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col space-y-3">
+<a class="text-gray-500 dark:text-gray-400 font-plus-jakarta-sans text-xs hover:text-orange-500 dark:hover:text-orange-400 underline decoration-2 underline-offset-4 transition-opacity" href="#">Terms of Service</a>
+<a class="text-gray-500 dark:text-gray-400 font-plus-jakarta-sans text-xs hover:text-orange-500 dark:hover:text-orange-400 underline decoration-2 underline-offset-4 transition-opacity" href="#">Help Center</a>
+<a class="text-gray-500 dark:text-gray-400 font-plus-jakarta-sans text-xs hover:text-orange-500 dark:hover:text-orange-400 underline decoration-2 underline-offset-4 transition-opacity" href="#">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

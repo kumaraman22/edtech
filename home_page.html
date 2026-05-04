@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Udaan | 1:1 Live Learning for Your Child</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#6c4700",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-surface": "#0b1c30",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#dfe0e0",
+                        "on-tertiary-fixed": "#001a42",
+                        "inverse-on-surface": "#eaf1ff",
+                        "secondary-fixed": "#e2e2e2",
+                        "tertiary-fixed-dim": "#adc6ff",
+                        "outline-variant": "#d7c4ad",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-variant": "#d3e4fe",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#d8e2ff",
+                        "on-error": "#ffffff",
+                        "background": "#f8f9ff",
+                        "tertiary-container": "#a4c0ff",
+                        "on-background": "#0b1c30",
+                        "primary-fixed-dim": "#ffb94c",
+                        "on-tertiary-container": "#004ba3",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#eff4ff",
+                        "secondary": "#5d5f5f",
+                        "surface-tint": "#815500",
+                        "inverse-primary": "#ffb94c",
+                        "on-primary-fixed": "#291800",
+                        "surface": "#f8f9ff",
+                        "surface-container-high": "#dce9ff",
+                        "surface-bright": "#f8f9ff",
+                        "primary": "#815500",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#616363",
+                        "on-primary-fixed-variant": "#624000",
+                        "outline": "#847561",
+                        "surface-dim": "#cbdbf5",
+                        "inverse-surface": "#213145",
+                        "on-surface-variant": "#524534",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "tertiary": "#005ac2",
+                        "primary-container": "#ffb129",
+                        "surface-container": "#e5eeff",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffddb2",
+                        "on-tertiary-fixed-variant": "#004395"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "xl": "80px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Lexend"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "body-md": ["Lexend"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "label-caps": ["Lexend"],
+                        "h2": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h2": ["36px", { "lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .ai-action-gradient {
+            background: linear-gradient(135deg, #815500 0%, #005ac2 100%);
+        }
+
+        .squishy-button {
+            transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .squishy-button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md">
+    <!-- TopAppBar Section -->
+    <nav
+        class="bg-white/95 dark:bg-slate-950/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 dark:border-slate-800 shadow-sm">
+        <div class="flex justify-between items-center h-20 px-8 max-w-7xl mx-auto">
+            <a class="text-2xl font-black text-amber-500 tracking-tight" href="#">Udaan</a>
+            <div class="hidden md:flex items-center space-x-8 font-['Plus_Jakarta_Sans'] text-sm font-medium">
+                <a class="text-amber-500 font-bold border-b-2 border-amber-500 pb-1" href="#">Home</a>
+                <div class="relative group">
+                    <button class="text-slate-600 dark:text-slate-300 hover:text-amber-500 flex items-center gap-1">
+                        Courses <span class="material-symbols-outlined text-sm">expand_more</span>
+                    </button>
+                </div>
+                <a class="text-slate-600 dark:text-slate-300 hover:text-amber-500 transition-all duration-200"
+                    href="#">About Us</a>
+                <a class="text-slate-600 dark:text-slate-300 hover:text-amber-500 transition-all duration-200"
+                    href="#">Blogs</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button
+                    class="hidden lg:block text-slate-600 font-medium px-4 py-2 hover:bg-slate-50 transition-all duration-200 rounded-full">Login</button>
+                <button
+                    class="bg-primary-container text-on-primary-container font-bold px-6 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-200 scale-95 active:scale-90">
+                    Book a FREE trial
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden pt-12 md:pt-20 pb-32">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <span
+                    class="inline-block py-1 px-4 rounded-full bg-tertiary-container text-on-tertiary-container font-label-caps mb-6">NEW
+                    AGE LEARNING</span>
+                <h1 class="font-h1 text-h1 text-on-surface mb-6">1:1 live learning for your child to reach their <span
+                        class="text-primary">full potential</span></h1>
+                <p class="font-body-lg text-body-lg text-secondary mb-8 max-w-lg">One child. One mentor. Real attention.
+                    Clear progress. Tailored curriculum that evolves with your child's interests.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button
+                        class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-primary/20 transition-all squishy-button">
+                        Book a FREE trial class
+                    </button>
+                    <div class="flex items-center gap-3 px-4">
+                        <div class="flex -space-x-3">
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
+                                <img alt="User" data-alt="avatar of a smiling young student in a blue shirt"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC58Hfc5OaxRboQ0tMvz7mdBSkWMPp8giQrGJRCWugO0NPzs7C29w0mVGETgi1hyPRDHFtu-VF2FwSzQD_YYHIWh6Q5riYLgrXDmiTlU2jPK-ESzpF5FSXYyF3xLvDyOXpFi6Wmwr8kcafzbb0cZzn9j1c1La3qd-jjHcfos8LDVokBckzyHE-UKYckWRM5UIN0abDeUEtiO4oDPTplM_awEfD0IvPXJPfwHz6JvYyB6H-Wa3fXnbGPK5O2Hl6xyKjkoAbTFTFn1Qyz" />
+                            </div>
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
+                                <img alt="User" data-alt="avatar of a happy student girl with glasses"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmKnPu2MMxwfOwPymaf1zrbCitfgm4O6ysO-J_I-AS3gAVTM9RuqcH5XDH3O_kb4ej9v0oPLlFqxaPzW6N5SYtKS5sa7eZSWCpyifRsx50DwQNA-m_JkY1nBR4a97Gq-w3HZBWlpj8dqtno0lWEqR6ogzztoU5oXmiWuZ8_ar6_wW_eZKdB2qZ463Yf9LwFJiWn-CFL4jtlbwO9ZT0zv0YsDJ3IGyG4fzN4DCGAAlsPxkBJkx2Ao6PMvHMmvaB5DXq62lVKgFjFmXO" />
+                            </div>
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
+                                <img alt="User" data-alt="avatar of a cheerful young boy with a cap"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDINj19cSrnI-jq7wckNR_2CP9kkXP8C1VCqNO_tXpXzKsOL0JRDGP0Q-aiZo10C8e_0wKwHXtFPVeQwyBXtf69eSw1DDz-ZmUtpZLZfWHLkIzRWF3yaHPZnfQhc1AXkrO-PbYt_CS8iLLszFRQ8YEewJML_EcpiWDPPjSBm7krLK2Cp3ipSJYGjDETQHq0Ik7jwcuemI-eG9KCZppkcv-OTYb2cfn_bPUOWzkFitPViyz0qcN4zTaHl2KXESW6qq-lJgMMbJW2VvvP" />
+                            </div>
+                        </div>
+                        <span class="text-sm font-medium text-secondary">Join 50k+ students</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute -z-10 w-full h-full bg-primary-container/10 rounded-full blur-3xl transform translate-x-10 translate-y-10">
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                    <img class="w-full aspect-[4/3] object-cover"
+                        data-alt="A young student smiling and interacting with a laptop during a one on one online tutoring session in a bright modern room"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoSO9-1rGVt52rdJIK3IU6nBx5NeS2fQJoDr9uSoEm16qFeCx8XnhZncn_Dyft5oSKiy5I8x96B6cn5u1JpI0vKyW-g2Y0Nr_ZB2njWOPMNGpdhYSBsglhgfw5siRhys-gY_PP-5qEj9aTZFGSD6P7ZArZGW4f-hhf34Qz8fwNAeR9F6kONUUqC5IJSeTB8kBoBwPX4o9lRazu3upw9h8j9gFON0kp4MJeAEEOk43qAKFmM7GA77-s028_c8YucP5frWcbyY-WotQH" />
+                </div>
+                <!-- Floating Badges -->
+                <div class="absolute -top-6 -left-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-bounce"
+                    style="animation-duration: 3s">
+                    <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                        <span class="material-symbols-outlined">science</span>
+                    </div>
+                    <span class="font-bold">Science</span>
+                </div>
+                <div class="absolute top-1/4 -right-8 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-bounce"
+                    style="animation-duration: 3s">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                        <span class="material-symbols-outlined">code</span>
+                    </div>
+                    <span class="font-bold">Coding</span>
+                </div>
+                <div class="absolute -bottom-8 left-12 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-bounce"
+                    style="animation-duration: 3s">
+                    <div class="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-600">
+                        <span class="material-symbols-outlined">functions</span>
+                    </div>
+                    <span class="font-bold">Math</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Floating Stats Section -->
+    <section class="max-w-5xl mx-auto px-8 relative -mt-16">
+        <div
+            class="bg-inverse-surface text-inverse-on-surface rounded-full py-6 px-12 shadow-2xl flex items-center justify-center gap-6 text-center">
+            <span class="material-symbols-outlined text-primary-container">public</span>
+            <p class="font-h3 text-lg md:text-xl">
+                <span class="font-black text-primary-container">51,793</span> students have experienced 1:1 classes with
+                <span class="font-bold">Udaan</span> globally.
+            </p>
+        </div>
+    </section>
+    <!-- The Proven Advantage Section -->
+    <section class="py-xl max-w-7xl mx-auto px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-h2 text-h2 mb-4">The Proven Advantage of 1:1 Learning</h2>
+            <p class="font-body-lg text-secondary max-w-2xl mx-auto">Research shows that students in 1:1 learning
+                environments perform better than 98% of students in traditional classrooms.</p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-16 items-center mb-16">
+            <div class="space-y-8">
+                <div class="bg-surface-container-low p-8 rounded-3xl border border-surface-container">
+                    <img class="w-full rounded-2xl mb-6 shadow-sm"
+                        data-alt="Modern achievement graph showing exponential growth in student performance metrics with colorful data points"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX_NMnhVjIUAYCPCQe-VMvDQ8qyzHuujb4nVrhhr-C05Sr7uUo178V0mu7sUosY0w5cJbGy887LB6u-zWceOY7P6dPjBCCbTbMN8WL3ch7pFkQ1M7G4o3VMUxuVqZhwxFjD3eqUe_wT20GRNE0l77tQULUhJ52_sMA5ulhSen9f7EA611gJ4fqO48UHl3Nd3l-HjBLh6KBufDBIEPFCDDy-dJ65BdUz7JJJn86cqa28tSWT7Iu7PybkWwi_vkzCSWRYU3US-NJ8mMc" />
+                    <p class="text-on-surface-variant italic font-medium">"Individualized attention allows for immediate
+                        course correction and deep conceptual understanding that isn't possible in a group."</p>
+                </div>
+            </div>
+            <div class="grid gap-6">
+                <div
+                    class="flex gap-6 items-start p-6 rounded-2xl hover:bg-white transition-all hover:shadow-md border border-transparent hover:border-slate-100">
+                    <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-amber-600 text-3xl">videocam</span>
+                    </div>
+                    <div>
+                        <h3 class="font-h3 text-h3 mb-2">Live 1:1 online classes</h3>
+                        <p class="text-secondary">Direct interaction with elite mentors who adapt to your child's pace
+                            and style.</p>
+                    </div>
+                </div>
+                <div
+                    class="flex gap-6 items-start p-6 rounded-2xl hover:bg-white transition-all hover:shadow-md border border-transparent hover:border-slate-100">
+                    <div class="w-16 h-16 rounded-2xl bg-blue-100 flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-blue-600 text-3xl">insights</span>
+                    </div>
+                    <div>
+                        <h3 class="font-h3 text-h3 mb-2">Mastery-based progress tracking</h3>
+                        <p class="text-secondary">We move forward only when the core concept is fully mastered, ensuring
+                            no gaps in knowledge.</p>
+                    </div>
+                </div>
+                <div
+                    class="flex gap-6 items-start p-6 rounded-2xl hover:bg-white transition-all hover:shadow-md border border-transparent hover:border-slate-100">
+                    <div class="w-16 h-16 rounded-2xl bg-purple-100 flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-purple-600 text-3xl">chat</span>
+                    </div>
+                    <div>
+                        <h3 class="font-h3 text-h3 mb-2">Real-time feedback &amp; guidance</h3>
+                        <p class="text-secondary">Instant feedback cycles help build confidence and correct
+                            misconceptions on the spot.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Getting Started Section -->
+    <section class="bg-surface-container py-xl">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-h2 text-h2 text-center mb-16">Get started in 3 simple steps</h2>
+            <div class="grid md:grid-cols-3 gap-12 relative">
+                <!-- Connector Line -->
+                <div
+                    class="hidden md:block absolute top-12 left-1/4 right-1/4 h-0.5 bg-dashed border-t-2 border-dashed border-primary/30 -z-0">
+                </div>
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div
+                        class="w-20 h-20 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-2xl mb-6 shadow-xl">
+                        1</div>
+                    <h3 class="font-h3 text-h3 mb-3">Select course</h3>
+                    <p class="text-secondary px-4">Choose from our specialized programs in Math, Coding, Science, or
+                        English.</p>
+                </div>
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div
+                        class="w-20 h-20 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-2xl mb-6 shadow-xl">
+                        2</div>
+                    <h3 class="font-h3 text-h3 mb-3">Book the FREE trial class</h3>
+                    <p class="text-secondary px-4">Experience our 1:1 platform and meet your dedicated mentor for the
+                        first time.</p>
+                </div>
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div
+                        class="w-20 h-20 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-2xl mb-6 shadow-xl">
+                        3</div>
+                    <h3 class="font-h3 text-h3 mb-3">Enroll for the course</h3>
+                    <p class="text-secondary px-4">Begin your child's personalized learning journey with a customized
+                        curriculum.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Online Courses Section -->
+    <section class="py-xl max-w-7xl mx-auto px-8">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+            <div>
+                <h2 class="font-h2 text-h2 mb-4">Our Online Courses</h2>
+                <p class="text-secondary text-lg">Curriculums designed by experts for different age groups.</p>
+            </div>
+            <div class="flex gap-2">
+                <button
+                    class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-surface-container transition-colors">
+                    <span class="material-symbols-outlined">chevron_left</span>
+                </button>
+                <button
+                    class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg">
+                    <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+            </div>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Coding -->
+            <div
+                class="bg-white rounded-[16px] border border-slate-100 shadow-sm hover:shadow-xl transition-all group overflow-hidden flex flex-col h-full border-t-[4px] border-t-blue-500">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-xs font-bold">AGE 6-17</span>
+                        <span class="material-symbols-outlined text-blue-600">code</span>
+                    </div>
+                    <h3 class="font-h3 text-xl mb-3">Coding</h3>
+                    <p class="text-sm text-secondary mb-6">From visual blocks to Python &amp; Java. Building apps,
+                        games, and logic from scratch.</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button
+                        class="w-full py-3 rounded-full border-2 border-blue-500 text-blue-600 font-bold hover:bg-blue-50 transition-colors">See
+                        Details</button>
+                </div>
+            </div>
+            <!-- Math -->
+            <div
+                class="bg-white rounded-[16px] border border-slate-100 shadow-sm hover:shadow-xl transition-all group overflow-hidden flex flex-col h-full border-t-[4px] border-t-amber-500">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="bg-amber-50 text-amber-600 px-3 py-1 rounded-full text-xs font-bold">AGE
+                            5-15</span>
+                        <span class="material-symbols-outlined text-amber-600">calculate</span>
+                    </div>
+                    <h3 class="font-h3 text-xl mb-3">Mathematics</h3>
+                    <p class="text-sm text-secondary mb-6">Mastering concepts through visualization and real-world
+                        problem-solving, not just rote memorization.</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button
+                        class="w-full py-3 rounded-full border-2 border-amber-500 text-amber-600 font-bold hover:bg-amber-50 transition-colors">See
+                        Details</button>
+                </div>
+            </div>
+            <!-- English -->
+            <div
+                class="bg-white rounded-[16px] border border-slate-100 shadow-sm hover:shadow-xl transition-all group overflow-hidden flex flex-col h-full border-t-[4px] border-t-purple-500">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="bg-purple-50 text-purple-600 px-3 py-1 rounded-full text-xs font-bold">AGE
+                            7-16</span>
+                        <span class="material-symbols-outlined text-purple-600">history_edu</span>
+                    </div>
+                    <h3 class="font-h3 text-xl mb-3">English</h3>
+                    <p class="text-sm text-secondary mb-6">Confidence in public speaking, creative writing, and
+                        impeccable grammar for global communication.</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button
+                        class="w-full py-3 rounded-full border-2 border-purple-500 text-purple-600 font-bold hover:bg-purple-50 transition-colors">See
+                        Details</button>
+                </div>
+            </div>
+            <!-- Science -->
+            <div
+                class="bg-white rounded-[16px] border border-slate-100 shadow-sm hover:shadow-xl transition-all group overflow-hidden flex flex-col h-full border-t-[4px] border-t-green-500">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="bg-green-50 text-green-600 px-3 py-1 rounded-full text-xs font-bold">AGE
+                            8-16</span>
+                        <span class="material-symbols-outlined text-green-600">science</span>
+                    </div>
+                    <h3 class="font-h3 text-xl mb-3">Science</h3>
+                    <p class="text-sm text-secondary mb-6">Interactive experiments and visual explanations of physics,
+                        chemistry, and biology basics.</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button
+                        class="w-full py-3 rounded-full border-2 border-green-500 text-green-600 font-bold hover:bg-green-50 transition-colors">See
+                        Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Elevate Daily Learning (Bento Section) -->
+    <section class="py-xl bg-white">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-h2 text-h2 text-center mb-16">Elevate Daily Learning</h2>
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- AfterSchool App -->
+                <div
+                    class="bg-surface-container-low rounded-3xl p-8 md:p-12 flex flex-col md:flex-row gap-8 items-center overflow-hidden relative">
+                    <div class="flex-1 space-y-6">
+                        <h3 class="font-h2 text-h2">Udaan AfterSchool app</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="font-medium">24/7 Access to mentors</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="font-medium">Daily homework help</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="font-medium">Interactive practice tests</span>
+                            </li>
+                        </ul>
+                        <div class="flex gap-4 pt-4">
+                            <img alt="Play Store" class="h-10 cursor-pointer"
+                                data-alt="Google Play store download badge"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxP4YxdPzHaAm-OFvoElMOa9EI3E4vks9EHPa3bG3_i0V7UkSJkcwKwO-2ggBFXUYlE7VXdNJWqYp_7cX8bQgcCuoQ7Q_oZ3OFj92XMJlbUj6J7ySM1pSmP566nxx25A3oILsV8CaI7rPUCnYKd4kmDb2pEI2dJ3o0OrcOIi7rEoL0loOoSgucbsgimj0Zt26g962ncbGmQ6xy5xX_9l3inUoU-2QonUkSazbKXTzlAh4WY_TnnIACt3DElHdUd9Em_Tgee_YoN8qU" />
+                            <img alt="App Store" class="h-10 cursor-pointer" data-alt="Apple App Store download badge"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI1dDec6339uAN8UetYNnia_EB8_xVlk3w1b9Lc7eJF31EOHrUSBFjOxaxhb4Xu4TleA9u5rO9Ulf4u255P8oV3IbESO4X0TsTAD2T_RSFUjlKBKRu6LxCqlIAIGZ3ens0yRN0SlxZkm-mrzbIOl9xzlTWUUZ6j-5EU6tDPxygGIEOACPYOa5WMb7t_bgQmzu86jJME5BbzG6mQ0K6Eb3xlWPBuCVmQBlF1phpl9cajoWwaPyX0rzB87P2ovsyIyJq6LXY4XP1kHOo" />
+                        </div>
+                    </div>
+                    <div class="flex-1 relative">
+                        <img alt="Mobile App"
+                            class="w-full max-w-[280px] mx-auto rounded-[40px] shadow-2xl border-8 border-white"
+                            data-alt="Smartphone showing a colorful educational dashboard with progress graphs and mentor profile pictures"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvrP0NYOivh29Xqgw-foAqPURp_tSQ2UjLT3x7hsaxd-dnWN8Fup01vc-hCso5l3wn5Fl7hNRyttUYuCHYXq2yPf_u7ucV6VxcyfF0C0RCuKWCPn_CZB4hqYa3CsGwybTAbVjNZtZ7HqCnficC0wJ-WizGi-oiLdUpCUsLPcbQQ1tO2SttpPhfHGTnqWh_AyLh8RhA-zNfQ5_tsDydIz-2UCHyc3jHJQ9dztb1SU8jsaOf2RjNT_i7N_hnf-QrdxDaFxX-uZbC-Zgk" />
+                    </div>
+                </div>
+                <!-- Sandbox Platform -->
+                <div class="ai-action-gradient rounded-3xl p-8 md:p-12 text-white relative overflow-hidden group">
+                    <div class="relative z-10">
+                        <span
+                            class="inline-block px-3 py-1 bg-white/20 rounded-full text-xs font-bold mb-4 backdrop-blur-md">EXPERIMENTAL
+                            SPACE</span>
+                        <h3 class="font-h2 text-h2 text-white mb-6">Sandbox platform</h3>
+                        <p class="text-white/80 mb-8 max-w-sm">An AI-powered playground where students can build, break,
+                            and recreate digital projects safely.</p>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined"
+                                    style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                                <span>Collaborative AI coding assistant</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined"
+                                    style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+                                <span>Instant project hosting</span>
+                            </li>
+                        </ul>
+                        <button
+                            class="bg-white text-primary px-8 py-3 rounded-full font-bold shadow-lg hover:bg-slate-50 transition-all squishy-button">Explore
+                            Sandbox</button>
+                    </div>
+                    <div
+                        class="absolute right-0 bottom-0 opacity-20 pointer-events-none transform translate-x-1/4 translate-y-1/4 group-hover:scale-110 transition-transform duration-700">
+                        <span class="material-symbols-outlined text-[300px]">hub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="py-xl max-w-7xl mx-auto px-8">
+        <div class="text-center mb-16">
+            <div class="flex items-center justify-center gap-2 mb-4">
+                <span class="material-symbols-outlined text-amber-500"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-amber-500"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-amber-500"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-amber-500"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-amber-500"
+                    style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+                <span class="font-bold ml-2">4.5+/5 Rating from Parents</span>
+            </div>
+            <h2 class="font-h2 text-h2">Trusted by thousands of families</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div
+                class="bg-surface-container-low p-8 rounded-3xl border border-surface-container shadow-sm hover:shadow-md transition-all">
+                <p class="text-on-surface-variant mb-6">"My daughter's math confidence has skyrocketed. The 1:1 format
+                    is exactly what she needed to ask questions without hesitation."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+                        <img alt="Parent" data-alt="Portrait of a smiling middle-aged woman with blonde hair"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFNDzvlRA9R-SbvC4eJYLJKsCFMuxuqg5PrNzu0c_zqxBO14EMAS1DNIJ01GtIUyITG9qeQjM9kbABBoV8afUzsy0TlPz_frvevP6QLakFFjypOxXlo_Kh5qwMVtYxe-Zj4wIlLt5dw8ZkEoFVbQ9bn5PFFW1c-mwlqX5llF_0pm6K5HauZQjYElu6as1M9ms1m1nr6cFTZuee7UEaKFUQktzzPjJKWwbugTKBSmqFVFNM04HhEnrxaDSIowNKNpsXfC3s4S5P6QcG" />
+                    </div>
+                    <div>
+                        <p class="font-bold">Sarah Jenkins</p>
+                        <p class="text-xs text-secondary">Mother of 8-year-old</p>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-surface-container-low p-8 rounded-3xl border border-surface-container shadow-sm hover:shadow-md transition-all">
+                <p class="text-on-surface-variant mb-6">"Udaan doesn't just teach coding; they teach problem-solving. My
+                    son is now building his own mini-games in Python!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+                        <img alt="Parent" data-alt="Portrait of a professional man with dark hair and glasses"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1i5KFEG7EAKP53ZAX-1DXSmCdRj4QdNfbuviaRjEVwqmdOPSjMuKARUdbT-NU98CO_EyXuJ-0hPcjYfMubwg9FNOdldfAGcU6NITyaoxIKNGRnvqSJ8fBoA_bEAcVHkvlyj_WHcooT5Qy2CRDhmvjp1zY8D7xcwMTaYwliyJ5NdGUkKFksI4MaSUymwqOADWd2GnakmLzWc6A14dibIzxVM_fU7f-gLvrxgYAH--9Bev9r-oHbGjKld67ucwSKZVjYvoAwv92rig6" />
+                    </div>
+                    <div>
+                        <p class="font-bold">David Chen</p>
+                        <p class="text-xs text-secondary">Father of 12-year-old</p>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-surface-container-low p-8 rounded-3xl border border-surface-container shadow-sm hover:shadow-md transition-all">
+                <p class="text-on-surface-variant mb-6">"The mentors are world-class. They are patient, encouraging, and
+                    truly care about my child's individual progress."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+                        <img alt="Parent" data-alt="Portrait of a cheerful woman with curly dark hair"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaD6rtzMc1Ponyox6ZOEIwrL0WTWo-e_JNUjx5yit5tsdvB4QUkRNw8rU32SlP5Z26EvkqD78yBmUjOvaEW95vcF5LOCKwVJMAxn7zzpcbymtPS4g8qDCISniOhoJPh3z4BZllVRJHMuLaFWtkJeydrYHrFUNl56mRqELBLenNX2vd7aXmihc0zfYvletGNsms2plqflCzerKVY1MtHKSYtMRoE9nwJykT1n-v8F6t6vOQamqajHAK6f7eOmz7bt-LWrn46sThgfh1" />
+                    </div>
+                    <div>
+                        <p class="font-bold">Elena Rodriguez</p>
+                        <p class="text-xs text-secondary">Mother of 10-year-old</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 py-16 px-8 max-w-7xl mx-auto">
+            <div class="col-span-1 md:col-span-1">
+                <span class="text-xl font-bold text-amber-500 mb-4 block">Udaan</span>
+                <p class="text-slate-500 dark:text-slate-400 mb-6">Empowering young minds through 1:1 live learning.
+                    Professional, innovative, and encouraging education.</p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">social_leaderboard</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">alternate_email</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">camera</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Quick Links</h4>
+                <ul class="space-y-4 font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Courses</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">About Us</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Blogs</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Careers</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Support</h4>
+                <ul class="space-y-4 font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Privacy Policy</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Terms of Service</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Refund Policy</a></li>
+                    <li><a class="hover:text-amber-500 transition-colors" href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Get in touch</h4>
+                <ul class="space-y-4 font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-amber-500">mail</span>
+                        <span>aman@udaan.com</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-amber-500">call</span>
+                        <span>+91-9608115545</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-amber-500">location_on</span>
+                        <span>123 Innovation Drive, Tech City, Noida, Uttar Pradesh</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200 dark:border-slate-800 text-center font-['Plus_Jakarta_Sans'] text-xs text-slate-400">
+            © 2026 Udaan. Empowering young minds through 1:1 live learning. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+
+</html>

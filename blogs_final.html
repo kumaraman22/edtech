@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Udaan Blogs - Empowering Education Through Stories</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Lexend:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#6c4700",
+                      "on-secondary-fixed-variant": "#454747",
+                      "inverse-surface": "#213145",
+                      "secondary-fixed": "#e2e2e2",
+                      "surface-container-high": "#dce9ff",
+                      "primary-fixed": "#ffddb2",
+                      "on-primary-fixed": "#291800",
+                      "inverse-on-surface": "#eaf1ff",
+                      "surface-container": "#e5eeff",
+                      "on-primary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "surface-variant": "#d3e4fe",
+                      "primary": "#815500",
+                      "on-surface": "#0b1c30",
+                      "on-secondary-container": "#616363",
+                      "secondary": "#5d5f5f",
+                      "outline-variant": "#d7c4ad",
+                      "primary-fixed-dim": "#ffb94c",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#f8f9ff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#dfe0e0",
+                      "error-container": "#ffdad6",
+                      "tertiary-container": "#a4c0ff",
+                      "surface-dim": "#cbdbf5",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "tertiary": "#005ac2",
+                      "on-tertiary-fixed-variant": "#004395",
+                      "on-tertiary-container": "#004ba3",
+                      "surface": "#f8f9ff",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#d8e2ff",
+                      "outline": "#847561",
+                      "on-primary-fixed-variant": "#624000",
+                      "primary-container": "#ffb129",
+                      "on-tertiary-fixed": "#001a42",
+                      "on-surface-variant": "#524534",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "surface-tint": "#815500",
+                      "on-error": "#ffffff",
+                      "background": "#f8f9ff",
+                      "tertiary-fixed-dim": "#adc6ff",
+                      "surface-container-low": "#eff4ff",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-background": "#0b1c30",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#ffb94c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "80px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "md": "24px",
+                      "lg": "48px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Lexend"],
+                      "h2": ["Plus Jakarta Sans"],
+                      "body-lg": ["Lexend"],
+                      "h1": ["Plus Jakarta Sans"],
+                      "h3": ["Plus Jakarta Sans"],
+                      "body-md": ["Lexend"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "h2": ["36px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .active-nav-border {
+            border-bottom: 2px solid #815500;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md dark:bg-slate-950/90 border-b border-slate-100 dark:border-slate-800 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center h-20 px-6 lg:px-12 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tight text-amber-500 dark:text-amber-400">Udaan</div>
+<nav class="hidden md:flex items-center space-x-8 font-['Plus_Jakarta_Sans'] text-base font-medium">
+<a class="text-slate-600 dark:text-slate-300 hover:text-amber-500 transition-all duration-300" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-amber-500 transition-all duration-300" href="#">Courses</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-amber-500 transition-all duration-300" href="#">About Us</a>
+<a class="text-amber-600 dark:text-amber-400 font-bold border-b-2 border-amber-500 pb-1" href="#">Blogs</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block px-6 py-2 bg-primary text-on-primary rounded-full font-label-caps hover:shadow-lg transition-all duration-200 active:scale-95">Enroll Now</button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-xl">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 mb-lg">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 border-b border-outline-variant pb-8">
+<div class="max-w-2xl">
+<h1 class="font-h1 text-h1 text-on-surface mb-4">Educational Insights</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Stay updated with the latest trends in child education, AI-powered learning paths, and creative teaching methodologies.</p>
+</div>
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface font-label-caps text-sm hover:bg-primary-container transition-colors">Latest</button>
+<button class="px-4 py-2 rounded-full bg-white text-on-surface-variant font-label-caps text-sm hover:bg-surface-container-high transition-colors">Popular</button>
+<button class="px-4 py-2 rounded-full bg-white text-on-surface-variant font-label-caps text-sm hover:bg-surface-container-high transition-colors">Tutorials</button>
+</div>
+</div>
+</section>
+<!-- Featured Post - Asymmetric Layout -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 mb-xl">
+<div class="relative group overflow-hidden rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-md transition-all duration-500">
+<div class="flex flex-col lg:flex-row">
+<div class="lg:w-7/12 overflow-hidden h-[400px]">
+<img alt="Featured Blog Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A bright, airy classroom setting showing a young student interacting with a glowing digital tablet. The room features soft natural light streaming through large windows, with minimalist wooden furniture and a clean primary color palette. The aesthetic is modern, professional, and encouraging, focusing on the intersection of technology and traditional learning environments." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqBbeA7oZ1w3-tlAPR3paA_nMfMvNTNizxT1gz3Fb0h08LZEVu1gmziVPeXGoQX46wN5uLOp8buV3a_EA8-5CK5njzTYr2msiGvWlsDqJHODsN5mP9SzJhgEmENfewxpvwaIGSGUgofXuaFrEPqHRCPruA0dd6lyPV2p05S2Syb7PqO0-XKKRtmxkOeD0-uPsy0biLxe_qPCU9k5-i4lEAjtSR9_9L-k04tmId7tvI6g8YQdBdX-Kf4dfx0YWN8ZqXcycKke33fwR1"/>
+</div>
+<div class="lg:w-5/12 p-10 flex flex-col justify-center">
+<span class="inline-block px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label-caps text-xs mb-6 w-fit uppercase">Featured AI Story</span>
+<h2 class="font-h2 text-h2 text-on-surface mb-4 leading-tight">The Future of AI in Early Childhood Education</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Discover how personalized AI learning pathways are helping children reach their creative milestones 40% faster than traditional methods.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">JD</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Dr. Jane Doe</p>
+<p class="text-xs text-slate-400">Oct 24, 2024</p>
+</div>
+</div>
+<a class="group/link flex items-center gap-2 text-primary font-bold hover:text-on-primary-container transition-colors" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-lg group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Blog Grid -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<article class="bg-white rounded-xl border border-slate-100 overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Blog Post One" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A close-up shot of colorful building blocks arranged artistically on a white surface, symbolizing creative learning and structured growth. The lighting is high-key and bright, creating a clean and minimalist aesthetic. Vibrant shades of primary orange and soft blues dominate the palette, reinforcing a professional yet friendly educational atmosphere in line with the Udaan brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvIJnc3NjP35K5eEqI2YfCEhl3jvMFX4ioUYJJFNkFEwj4gCQXwMntxl3h59ty4ufXGQpUUFIQ-Mc-Ch6ohE6opjWCBToSbsbUtQ-iPJbIsbPSFClxFAPyWiUlzMUDSMkSWfwnBoeTbrK2iPUuzXI1yKIbD_WJcbRC4S2vvLHf7lR1CvzQP6aS6_2pdyYe2db2_rUStcQCDEnRjflg0Jidintu_iTu8z8Wciq0Hyp5a4XGj2_ejTRb_sRhzbn7fflVmdH7YgcaIFKc"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur text-primary text-xs font-label-caps px-3 py-1 rounded-full shadow-sm">Pedagogy</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 text-on-surface mb-3 group-hover:text-primary transition-colors">Building Blocks of Cognitive Growth</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-6">Explore the sensory activities that stimulate neural development in toddlers through structured play.</p>
+<div class="flex items-center justify-between border-t border-slate-50 pt-4">
+<span class="text-xs text-slate-400">5 min read</span>
+<a class="text-primary font-bold text-sm flex items-center gap-1 group/btn" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-white rounded-xl border border-slate-100 overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Blog Post Two" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A wide-angle photo of a modern, tech-integrated library for children, featuring curved white bookshelves and ergonomic seating. The space is illuminated with soft, warm ambient lighting that suggests a peaceful yet innovative environment. The color palette consists of pristine whites and light greys with gentle orange accents, creating a high-end, professional educational vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0eEVfv6Lkjyg1orICJYdtbuobGyEA25zdeMgk2Xzugs65MOkYzBd8rn8EeHhSbbKLz8QGodGmS5byiH3wxTlc5K6cuWruqr81h-GugG_-AZyVz2DCa3wQZIjCw_Aa9tMWLxiAqOxYHUUTwYoffLoio2w0oVO5_Re7nxx2Y2c5mVmrfjE_zEzvDVGnKqnW9AMItAKqsAgAvyoK071yRXCOMhkB8as-DsMs6Iz_A9C7lu1PLjQCa5gUO3Oa8hblArQEMCR2l9l7DHVF"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur text-primary text-xs font-label-caps px-3 py-1 rounded-full shadow-sm">Technology</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 text-on-surface mb-3 group-hover:text-primary transition-colors">Screen Time: Quality vs Quantity</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-6">How to balance digital learning tools with physical interaction for a holistic educational experience.</p>
+<div class="flex items-center justify-between border-t border-slate-50 pt-4">
+<span class="text-xs text-slate-400">8 min read</span>
+<a class="text-primary font-bold text-sm flex items-center gap-1 group/btn" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-white rounded-xl border border-slate-100 overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Blog Post Three" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A serene image of a child drawing on a large white paper spread on a floor, with scattered artistic supplies around. The lighting is bright and airy, emphasizing a sense of freedom and creative exploration. The background is a clean, minimalist studio space with soft grey tones and vibrant orange highlights in the child's art tools, reflecting a professional design approach." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8vVZHvXf8pSFzL6aIHAvun7Kc5GyQMEEiBB3pe9tt-NIGjnOqVUrop1aA2FsfHpvU8RKgxl2PRxQLkCE5sAXkr9rgcene7br-wBGOkosSXOtmMxVTOlFBicsh9mK6Vm3_3ojAIFokyj9wbuxuQ_w2SIMc3ZClTKcZIuALi4_4q6EL79rM276p7RFc2p8FU_Ts4Pyb-pdcboQ8tZFPrLwdO3go7ajLJjehWdfqMoXMl2PBBrg8VldxVvEmAY7sW4yx0wkF5Zrsxp2h"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur text-primary text-xs font-label-caps px-3 py-1 rounded-full shadow-sm">Creativity</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 text-on-surface mb-3 group-hover:text-primary transition-colors">Unlocking Dormant Artistic Talent</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-6">Practical exercises to encourage creative expression in students during their early developmental years.</p>
+<div class="flex items-center justify-between border-t border-slate-50 pt-4">
+<span class="text-xs text-slate-400">4 min read</span>
+<a class="text-primary font-bold text-sm flex items-center gap-1 group/btn" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-white rounded-xl border border-slate-100 overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Blog Post Four" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A focused image of a digital user interface on a tablet screen showing an interactive learning path with colorful progress icons and pathways. The surrounding environment is a clean, high-key workspace with minimalist decor. The visual style is sleek and tech-forward, using a palette of soft primary orange and slate greys to convey a sense of professional innovation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcSlG6W2CWaufKyTEnXlmTAxEmtQRl83X--G8v0pWjydnnxXrZaEL_tq72LgujvOnL_gXQda7pN6bCPt-XVWyzZHi0rVr6zc6eknFUoE0sRnIkeRnfHG7732xPa2r3xa9krkRA3eGJAj8iixjmZlsurKjip67iSg37L0MD8aYokx6cBSheOUDBBWu1UVDbYOTVcCtvlRWelqE-DefZIB8pdvKvD7d5KEPcnsi51YdZncqsYYLFWkfvbuZyXYq1EFVGmoMGTlyGn0be"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur text-primary text-xs font-label-caps px-3 py-1 rounded-full shadow-sm">Innovation</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 text-on-surface mb-3 group-hover:text-primary transition-colors">Personalized Learning Paths</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-6">How Udaan's proprietary algorithm adapts to each student's unique learning speed and style.</p>
+<div class="flex items-center justify-between border-t border-slate-50 pt-4">
+<span class="text-xs text-slate-400">12 min read</span>
+<a class="text-primary font-bold text-sm flex items-center gap-1 group/btn" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="bg-white rounded-xl border border-slate-100 overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Blog Post Five" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A group of diverse children collaborating on a science project in a bright, modern lab environment. The scene is illuminated by soft, overhead gallery lighting, creating a professional and clean atmosphere. The aesthetic utilizes high-clarity layouts and a sophisticated palette of white and grey with vibrant primary accents, promoting a sense of communal discovery and innovative education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVKS8WrzpxKiCzbvCbZbz56wooGQcsSBJwqFr_WkAx7YAJugUMeRYPlYbT5yu8bZnIqwnQV_s2-7KMoooGLr5YtgU5WDrFWk1nFiybSo4ZUicknYM_n-PSnyrTLU0W8sMT40oBmlz8Ir3eoABqhOwyd_vxql1AOOIQ_cjSpeS2ZrVJWsWVBzhM9dSSTwwFlz4IVCftEOKFsYkiSTSZzOea4hNoOeGwQ8zelaj-i5yKejACkHTBBc0HL6mww6tp1d_amCyr5eGBAjAY"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur text-primary text-xs font-label-caps px-3 py-1 rounded-full shadow-sm">Community</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 text-on-surface mb-3 group-hover:text-primary transition-colors">The Power of Peer Collaboration</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-6">Why social interaction remains the most critical component of the digital learning revolution.</p>
+<div class="flex items-center justify-between border-t border-slate-50 pt-4">
+<span class="text-xs text-slate-400">7 min read</span>
+<a class="text-primary font-bold text-sm flex items-center gap-1 group/btn" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="bg-white rounded-xl border border-slate-100 overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Blog Post Six" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An artistic shot of a teacher's desk with a minimalist notebook and an innovative digital stylus, set in a bright and airy workspace. The lighting is soft and high-key, reflecting a modern and professional aesthetic. The color palette features clean whites and soft slates with intentional pops of primary orange, embodying the encouraging and innovative brand personality of Udaan education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgt1Lc7KAWHMNcA4QWIBelG1CeMTDYRJzpjU-NPZB8Y-RUif5zVepCYXRy1Qs41yIkzhsSUR6rPqX6BeRBSK_YWMElYWnHN7NotSBhbLubX68iQJ2bUDfWpUei6u6E_1-MR559DPCzkG6XphHb_J0_zAz7wk0HV-XnUP6p1ZM1rLY3PIw0LSXBumIdKxUv_f_yxlwh0aScTFaM8ZmCLf_75piq9g3w1aAAuGi7o8JXvvkPOckKiGs20YGPphLcVUAEX2XF2FXxpGx"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur text-primary text-xs font-label-caps px-3 py-1 rounded-full shadow-sm">Tips</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 text-on-surface mb-3 group-hover:text-primary transition-colors">10 Tips for Effective Home Learning</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-6">Establishing a productive environment for your child to thrive outside the traditional classroom.</p>
+<div class="flex items-center justify-between border-t border-slate-50 pt-4">
+<span class="text-xs text-slate-400">6 min read</span>
+<a class="text-primary font-bold text-sm flex items-center gap-1 group/btn" href="#">
+                                Read More
+                                <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 mt-xl">
+<div class="bg-surface-container rounded-[32px] p-12 text-center relative overflow-hidden">
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-tertiary-container/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-h2 text-h2 text-on-surface mb-4">Never miss an update</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Join 5,000+ parents and educators receiving our weekly newsletter on educational innovation.</p>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow px-6 py-4 rounded-full border-none focus:ring-2 focus:ring-primary shadow-sm font-body-md" placeholder="Your email address" type="email"/>
+<button class="px-8 py-4 bg-primary text-on-primary font-bold rounded-full hover:shadow-xl transition-all duration-300 whitespace-nowrap" type="submit">Subscribe Now</button>
+</form>
+<p class="text-xs text-slate-400 mt-6 font-label-caps">We respect your privacy. Unsubscribe at any time.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-none bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto py-12 px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-xl font-bold text-slate-900 dark:text-white">Udaan</span>
+<p class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">© 2024 Udaan Education. All rights reserved.</p>
+</div>
+<nav class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-amber-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-amber-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-amber-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Contact</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-amber-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">FAQ</a>
+</nav>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:-translate-y-1 transition-transform shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:-translate-y-1 transition-transform shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

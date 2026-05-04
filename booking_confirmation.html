@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Udaan - Booking Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#524534",
+                    "surface-tint": "#815500",
+                    "primary-fixed": "#ffddb2",
+                    "inverse-on-surface": "#eaf1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "on-primary-fixed": "#291800",
+                    "surface-container-highest": "#d3e4fe",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#eff4ff",
+                    "error": "#ba1a1a",
+                    "primary": "#815500",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#dfe0e0",
+                    "on-tertiary-fixed": "#001a42",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#a4c0ff",
+                    "primary-fixed-dim": "#ffb94c",
+                    "on-tertiary-fixed-variant": "#004395",
+                    "primary-container": "#ffb129",
+                    "surface": "#f8f9ff",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#dce9ff",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-tertiary-container": "#004ba3",
+                    "tertiary": "#005ac2",
+                    "surface-bright": "#f8f9ff",
+                    "outline-variant": "#d7c4ad",
+                    "secondary": "#5d5f5f",
+                    "surface-container": "#e5eeff",
+                    "secondary-fixed": "#e2e2e2",
+                    "background": "#f8f9ff",
+                    "inverse-primary": "#ffb94c",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-primary-fixed-variant": "#624000",
+                    "inverse-surface": "#213145",
+                    "tertiary-fixed": "#d8e2ff",
+                    "on-secondary-container": "#616363",
+                    "on-primary-container": "#6c4700",
+                    "outline": "#847561",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#adc6ff",
+                    "surface-variant": "#d3e4fe"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "md": "24px",
+                    "xl": "80px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "h2": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "label-caps": ["Lexend"],
+                    "h3": ["Plus Jakarta Sans"],
+                    "body-lg": ["Lexend"],
+                    "body-md": ["Lexend"]
+            },
+            "fontSize": {
+                    "h2": ["36px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .squishy-button {
+            transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .squishy-button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- Navbar from SCREEN_14 -->
+<nav class="bg-white/95 dark:bg-slate-950/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="max-w-7xl mx-auto px-8 w-full">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0">
+<a class="text-2xl font-black text-primary tracking-tight font-h2" href="#">Udaan</a>
+</div>
+<div class="hidden md:flex items-center justify-center flex-1 space-x-8 font-['Plus_Jakarta_Sans'] text-sm font-medium">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Home</a>
+<div class="relative group">
+<button class="text-on-surface hover:text-primary flex items-center gap-1 transition-colors">
+                            Courses <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+<a class="text-on-surface hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-on-surface hover:text-primary transition-colors" href="#">Blogs</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hidden lg:block text-on-surface font-semibold text-sm hover:text-primary transition-colors">Login</button>
+<button class="bg-primary-container text-on-primary-fixed-variant font-bold px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all scale-100 active:scale-95 text-sm">
+                        Book a FREE trial
+                    </button>
+</div>
+</div>
+</div>
+</nav>
+<main class="flex-grow max-w-7xl mx-auto w-full px-8 py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Content Left: Student Details -->
+<div class="lg:col-span-8 space-y-md">
+<section class="bg-white p-md md:p-8 rounded-[32px] border border-slate-100 shadow-sm">
+<h2 class="font-h2 text-h2 text-on-surface mb-md">Free Trial Booking</h2>
+<!-- Progress Steps -->
+<div class="flex items-center justify-between mb-xl px-lg relative">
+<div class="flex flex-col items-center gap-2 z-10">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-lg shadow-lg">1</div>
+<span class="font-label-caps text-primary font-bold">Student Info</span>
+</div>
+<div class="flex-grow h-0.5 border-t-2 border-dashed border-primary/30 mx-4"></div>
+<div class="flex flex-col items-center gap-2 z-10">
+<div class="w-12 h-12 rounded-full bg-surface-container-high border-2 border-slate-200 flex items-center justify-center text-on-surface-variant font-bold">2</div>
+<span class="font-label-caps text-on-surface-variant">Review</span>
+</div>
+</div>
+<!-- Student Detail Form -->
+<div class="space-y-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-xs">
+<label class="font-label-caps text-on-surface-variant ml-2">Student Name</label>
+<input class="w-full h-14 px-6 rounded-2xl border-outline-variant focus:ring-primary focus:border-primary bg-surface-container-low" placeholder="Enter student name" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-caps text-on-surface-variant ml-2">Grade</label>
+<select class="w-full h-14 px-6 rounded-2xl border-outline-variant focus:ring-primary focus:border-primary bg-surface-container-low">
+<option>Select Grade</option>
+<option>Grade 1-3</option>
+<option>Grade 4-6</option>
+<option>Grade 7-9</option>
+</select>
+</div>
+</div>
+<div class="space-y-md">
+<h4 class="font-h3 text-h3 text-on-surface">Select Courses</h4>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-sm">
+<div class="bg-white rounded-[16px] border-2 border-primary p-6 flex flex-col items-center text-center cursor-pointer transition-all shadow-md">
+<div class="w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center text-amber-600 mb-3">
+<span class="material-symbols-outlined text-2xl">calculate</span>
+</div>
+<span class="font-h3 text-base">Math</span>
+</div>
+<div class="bg-white rounded-[16px] border border-slate-100 p-6 flex flex-col items-center text-center cursor-pointer hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mb-3">
+<span class="material-symbols-outlined text-2xl">terminal</span>
+</div>
+<span class="font-body-md font-semibold text-on-surface-variant">Python</span>
+</div>
+<div class="bg-white rounded-[16px] border border-slate-100 p-6 flex flex-col items-center text-center cursor-pointer hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 mb-3">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</div>
+<span class="font-body-md font-semibold text-on-surface-variant">English</span>
+</div>
+<div class="bg-white rounded-[16px] border border-slate-100 p-6 flex flex-col items-center text-center cursor-pointer hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 mb-3">
+<span class="material-symbols-outlined text-2xl">biotech</span>
+</div>
+<span class="font-body-md font-semibold text-on-surface-variant">Science</span>
+</div>
+</div>
+</div>
+<button class="flex items-center gap-2 text-primary font-bold hover:underline transition-all group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">add_circle</span>
+                            Add another student
+                        </button>
+</div>
+</section>
+<!-- Journey Steps -->
+<section class="pt-lg">
+<h3 class="font-h2 text-h2 text-on-surface text-center mb-16">Get started in 3 simple steps</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+<div class="flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-2xl mb-6 shadow-xl">1</div>
+<h4 class="font-h3 text-h3 mb-3">Select course</h4>
+<p class="text-secondary px-4">Choose from our specialized programs in Math, Coding, Science, or English.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-2xl mb-6 shadow-xl">2</div>
+<h4 class="font-h3 text-h3 mb-3">Book FREE trial</h4>
+<p class="text-secondary px-4">Experience our 1:1 platform and meet your dedicated mentor for the first time.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-primary text-on-primary flex items-center justify-center font-black text-2xl mb-6 shadow-xl">3</div>
+<h4 class="font-h3 text-h3 mb-3">Enroll now</h4>
+<p class="text-secondary px-4">Begin your child's personalized learning journey with a customized curriculum.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Content Right: Booking Summary -->
+<div class="lg:col-span-4">
+<div class="sticky top-24 space-y-md">
+<div class="bg-white rounded-[32px] border border-slate-100 shadow-xl overflow-hidden">
+<div class="bg-primary-container p-6">
+<h3 class="font-h3 text-h3 text-on-primary-fixed-variant">Order Summary</h3>
+</div>
+<div class="p-8 space-y-6">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-h3 text-lg mb-1">Free Trial Session</p>
+<p class="text-sm text-secondary">Mathematics • Grade 4-6</p>
+</div>
+<span class="font-body-md text-secondary line-through">$49.00</span>
+</div>
+<div class="border-t border-slate-100 pt-6 space-y-4">
+<div class="flex justify-between text-body-md text-secondary">
+<span>Subtotal</span>
+<span>$49.00</span>
+</div>
+<div class="flex justify-between text-body-md text-green-600 font-bold">
+<span>Free Trial Discount</span>
+<span>- $49.00</span>
+</div>
+</div>
+<div class="border-t-2 border-slate-100 pt-6">
+<div class="flex justify-between items-center mb-8">
+<span class="font-h3 text-xl">Total Due</span>
+<span class="font-h2 text-h2 text-primary">$0.00</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-primary/20 transition-all squishy-button flex items-center justify-center gap-2">
+                                    Confirm Booking
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="text-[10px] text-center text-secondary mt-6 px-4 uppercase tracking-widest font-bold">No credit card required for trial</p>
+</div>
+</div>
+</div>
+<!-- Trust Indicators -->
+<div class="bg-surface-container-low p-6 rounded-[24px] border border-surface-container space-y-4 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<span class="font-label-caps text-on-surface font-bold">Secure Checkout</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">event_available</span>
+</div>
+<span class="font-label-caps text-on-surface font-bold">Flexible Rescheduling</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Testimonials Section -->
+<section class="mt-xl py-xl border-t border-slate-100">
+<div class="text-center mb-16">
+<div class="flex items-center justify-center gap-2 mb-4">
+<span class="material-symbols-outlined text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-amber-500" style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+<span class="font-bold ml-2">4.5+/5 Rating from Parents</span>
+</div>
+<h2 class="font-h2 text-h2">Trusted by thousands of families</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-surface-container-low p-8 rounded-3xl border border-surface-container shadow-sm hover:shadow-md transition-all">
+<p class="text-on-surface-variant mb-6 italic">"My daughter's math confidence has skyrocketed. The 1:1 format is exactly what she needed to ask questions without hesitation."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+<img alt="Sarah Jenkins" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARE-o2t2tnHVlcKsO4c_SBY57nMkFzWSTiNw5Lh4yLgkpTpG6TYQglmrIrEED5EF8peTlkpPg2-9SIEfxuT8GOLtKJ7OXH95T9XbQPaiwoA1uxwXo654ZzvnUlYECmIYLeauMpc070f214onvoBse2GY-QhfGziR-jDBKYuKj8HptX93Qn2tN7w-yj41PNBa2FZv3SjvKpKD2EcGaPfgkL7mxtqYEUdzx23ClaNFIJSq9LjpZdxoZVbk8YcwWcGRWR7pPzJ8MfMZbn"/>
+</div>
+<div>
+<p class="font-bold">Sarah Jenkins</p>
+<p class="text-xs text-secondary">Mother of 8-year-old</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl border border-surface-container shadow-sm hover:shadow-md transition-all">
+<p class="text-on-surface-variant mb-6 italic">"Udaan doesn't just teach coding; they teach problem-solving. My son is now building his own mini-games in Python!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+<img alt="David Miller" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaWdmYaCivzyQyImA9VwJFnt1rRMC9c3E0zlB04cD2GOck8o-infq9TlJCZheMxaQBsbxYLJNbqx6LEyT9qRc6fjPFNjshjdHm-qms7yHwVd8LLdnZTaecoepWmV9NUzyvCght9E8g8y4ftceoYMjXYGBB9FVTZeb0tQBezMbbzIXmhsRUgcwISCnsTjYsOF7qRPo9MFAJHM6zzxglsU9-XBsjBMpEF-oURIHGgiisvQy5AJjPGdW9w3i41dnovO_Yq6s5a1BD9WiD"/>
+</div>
+<div>
+<p class="font-bold">David Miller</p>
+<p class="text-xs text-secondary">Father of 12-year-old</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl border border-surface-container shadow-sm hover:shadow-md transition-all">
+<p class="text-on-surface-variant mb-6 italic">"The mentors are world-class. They are patient, encouraging, and truly care about my child's individual progress."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+<img alt="Priya Kapoor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzAzlqGXkJ_HMqmdXvcRkQZEyiqN9N3cTvhFHOVkZR7CbwV_6Jr5aYsRRfweeRv1-FYg8871jPOTC5tjJy45apyI5bRC5JSjLpw-l-AxBAHeBNL4eJbKzZ_LutXN88-X2qwvBG0Oq0zx5nICm3f-bIl8RD1vvn9Rj3w8lH7ifrDsZ-L7Cr4JWspENcT0RcaLzEDIA-QG1TVL-UaQsCpsLE3BEqR4BjlyZNfYy5Cy3KpT10hnfLAKMJP-LpJanIrolKxDaOwQgmA8Wn"/>
+</div>
+<div>
+<p class="font-bold">Priya Kapoor</p>
+<p class="text-xs text-secondary">Mother of 10-year-old</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from SCREEN_14 -->
+<footer class="bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 py-16 px-8 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-amber-500 mb-4 block">Udaan</span>
+<p class="text-slate-500 dark:text-slate-400 mb-6">Empowering young minds through 1:1 live learning. Professional, innovative, and encouraging education.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">camera</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-amber-500 transition-colors" href="#">Courses</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">Blogs</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">FAQs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Support</h4>
+<ul class="space-y-4 font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-amber-500 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">Refund Policy</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Get in touch</h4>
+<ul class="space-y-4 font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-500">mail</span>
+<span>hello@udaan.com</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-500">call</span>
+<span>+1 (800) 123-4567</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-500">location_on</span>
+<span>123 Innovation Drive, Tech City, CA 94043</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200 dark:border-slate-800 text-center font-['Plus_Jakarta_Sans'] text-xs text-slate-400">
+            © 2024 Udaan. Empowering young minds through 1:1 live learning. All Rights Reserved.
+        </div>
+</footer>
+</body></html>
